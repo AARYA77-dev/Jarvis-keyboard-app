@@ -49,5 +49,5 @@ dependencies {
     // The picker is styled with AppCompat theme attributes; its theme is applied only to the emoji panel.
     implementation("androidx.appcompat:appcompat:1.8.0")
 
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 }
